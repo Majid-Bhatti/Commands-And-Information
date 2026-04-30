@@ -1,0 +1,1354 @@
+
+#=> HubSpot
+Demo Video Hubspot Tools:
+https://drive.google.com/file/d/1HquLLY46qbWpVjG_5dZzG3zd5Kv98IcO/view
+https://app.hubspot.com/login
+appssyncconnector@gmail.com
+Admin123!@!
+
+
+Test case 1:
+1- Add products into HubSpot,Click on ‘Automate from top menu.
+2-Choose product event from  the webhook drowpdown. Click on connect button. HubSpot account page will be opened.
+3- Click on continue with HubSpot Tools app button. Signin with above shared HubSpot credentials.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Select “Create Product” channel event from “choose channel event” dropdown.
+6- Map the shopify variables into the create product form .
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and create the product.
+Expected Result:
+A product added into product in the HubSpot.
+
+Test case 1:
+1-To push customers as a contacts into HubSpot,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. HubSpot account page will be opened.
+3-Select the HubSpot account which you added previously.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions.
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “create/update contact” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the contact form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/app-sync-connector/ and create the customer.
+Expected Result:
+A new contact will be added into the HubSpot with details of the customer.
+E-g Customer has been updated into you HubSpot with customer data.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages
+
+
+
+#=> Klaviyo Test Cases
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/app-sync-connector/"
+App Name: Klaviyo Tools
+App Installation Link if required that follows Shopify auth process
+https://klaviyo.connectify.co/install?shop=yourstoredomain
+Open Klaviyo with following creds in new browser.
+Login link:
+https://www.klaviyo.com/login
+Account Credentials:
+Email: appssyncconnector@gmail.com
+Password: Admin123!
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your klaviyo accounts with your email address by the below link
+https://www.klaviyo.com/
+
+URL for a demo of the app’s installation and functionality:
+https://drive.google.com/file/d/1ARtP9ywJqzSxJXwtdwVv3j5U3GHi_WnA/view
+Video to generate and copy API keys from klaviyo
+https://drive.google.com/file/d/1V47ID2Mv5hCXr1GHMPYGVuEEqT8R_inF/view
+Test case 1:
+1.To add Shopify customers as subscribers into Klaviyo, click on 'Automate' from the top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A Klaviyo account page will open.
+3.Click on the 'Continue with Klaviyo Tools' app button. Sign in with the Klaviyo credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Add subscriber' channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables to the subscriber form fields.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/app-sync-connector/ and create a customer.
+Expected Result:
+A new subscriber will be added to Klaviyo with the details of the customer.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+Test case 2:
+1- Add subscriber into Klaviyo,Click on ‘Automate from top menu.
+2-Choose order event from  the webhook drowpdown. Click on connect button. Klaviyo account page will be opened.
+3- Select the Klaviyo account which you added previously.
+4-map the fields 
+5-Choose webhook from the select webhook topic  dropdown,choose order/create event.
+6-Select “Add Subscriber” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the Add subscriber form .
+8-Check the status/Enable button and press save button.
+9-10-Now go to shopify admin panel and create a order.
+Expected Result:
+A new subscriber will be added into the Klaviyo with details of the Order.
+
+
+
+
+#=> Constant Contact 
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/app-sync-connector/"
+App Name: Constant Contact Tools
+App Installation Link
+https://cc-integration.connectify.co/install?shop=storedomain
+Open Constant Contact with following creds in new browser.
+Login link:
+https://login.constantcontact.com/login/
+Account Credentials:
+Email: appssyncconnector@gmail.com
+Password: qwQW12!@571e1115
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Constant Contact accounts with your email address by the below link
+https://www.constantcontact.com/signup
+
+majidsoftarealliance@gmail.com
+AdminqwQW12!@
+
+appssyncconnector@gmail.com
+qwQW12!@571e1115
+
+Test case 1:
+1-To push customers as a contacts into Constant Contact,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Constant Contact account page will be opened.
+3-Click on continue with Constant Contact Tools app button. Signin with above shared Constant Contact credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “create contact” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the contact form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/app-sync-connector/ and create the customer.
+Expected Result:
+A new contact will be added into the Constant Contact with details of the customer.
+E-g Customer has been updated into you Constant Contact with customer data.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+Test case 2:
+1- Update customers into Constant Contact,Click on ‘Automate from top menu.
+2-Choose customers event from  the webhook drowpdown. Click on connect button. Constant Contact account page will be opened.
+3- Select the Constant Contact account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose customers/update event.
+5-Select “Update Contact channel event from “choose channel event” dropdown.
+6- Map the shopify variables into the update contact form .
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and update the customer.
+Expected Result:
+Contact updated successfully into  in the Constant Contact.
+
+
+
+#=> Mysql
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Mysql Tools
+App Installation Link
+https://mysql.connectify.co//install?shop=storedomain
+Mysql DB Credentials to connect with db to atomate 
+DB Host : 178.128.25.63
+Database name : connectify_qa
+Database username : dev
+Password : Test@2023	
+
+
+
+Test case 1:
+1-To push customers data into Mysql DB table,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook dropdown. Click on connect button. Mysql page will be opened.
+3-Click on continue with MysqlTools app button. Sign in with above shared Mysql credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “customers” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the customers form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A customer will be added into the Mysql with details of the customer.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+Test case 2:
+1- Add products into Mysql,Click on ‘Automate from top menu.
+2-Choose products event from  the webhook drowpdown. Click on connect button. Mysql account page will be opened.
+3- Select the Mysql account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Select “products “choose channel event” dropdown.
+6- Map the shopify variables into the products form .
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and add the product.
+Expected Result:
+product add successfully into  in the Mysql.
+
+
+
+#=> Postgres
+
+Demo Video of postgres tools app:
+https://drive.google.com/file/d/12iJv8OHBoAT2cFXVschCXT0uw-kEKUGC/view
+
+Demo Video of DB Connection using PG-Admin:
+https://drive.google.com/file/d/1O6myYhTexVv7V6qAdi1SJhygA9IIhHEZ/view
+
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Postgres Tools
+App Installation Link
+https://postgresql.connectify.co/install?shop=storedomain
+Postgres DB Credentials to connect with db to atomate & also with pg-admin
+host: tuffi.db.elephantsql.com
+DB Name: byfluaof
+user: byfluaof
+password: Bel-oAbER_A4S_IV3B2OEObeokIG5D7X	
+
+
+
+Test case 1:
+1-To push customers data into Postgres DB table,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Postgres page will be opened.
+3-Click on continue with PostgresTools app button. Signin with above shared Postgrescredentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “customers” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the customers form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A customer will be added into the Postgres with details of the customer.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+Test case 2:
+1- Add products into Postgres,Click on ‘Automate from top menu.
+2-Choose products event from  the webhook drowpdown. Click on connect button. Postgres account page will be opened.
+3- Select the Postgres account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Select “products “choose channel event” dropdown.
+6- Map the shopify variables into the products form .
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and add the product.
+Expected Result:
+product add successfully into  in the Postgres.
+
+
+
+
+
+#=> Zoho Sheet Tools
+
+Demo Video of Zoho Sheet tools app:
+https://drive.google.com/file/d/1SObaxE8cRXLKNl2cnvRVqUPZDyxKmcP9/view
+
+Demo Video to Create Client Id & Client Secret of Zoho CRM:
+https://drive.google.com/file/d/1vsi6zV91XGAqxEAv_j4IswWskD9bRnvh/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Zoho Sheet tools
+App Installation Link
+https://zohosheets.connectify.co/install?shop=storedomain
+
+Account Credentials:
+
+
+To Login Zoho Account :
+Email : appssyncconnector@gmail.com 
+Password : shopifyapps
+https://accounts.zoho.com/signin
+
+To Create New Zoho Account :
+https://accounts.zoho.com/register
+
+
+
+
+Test case 1:
+1-To push customers data into Zoho Sheet ,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Zoho Sheet account page will be opened.
+3-Click on continue with Zoho Sheet Tools app button or if you have your own credentials the Click on continue with your own app. Signin with above shared Zoho Sheet credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “Create Row” channel event from “choose channel event” dropdown.
+7-Select your workbook from “Workbooks Name” dropdown.
+8-Select your worksheet from “Worksheet Name” dropdown.
+9- Map the shopify variables into the Sheet Fields .
+10-Check the status/Enable button and press save button.
+11-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+12-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A customer will be added into the Zoho Sheet with details of the customer.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+Test case 2:
+1- Add products into Zoho Sheet,Click on ‘Automate from top menu.
+2-Choose products event from  the webhook drowpdown. Click on connect button. Zoho Sheet account page will be opened.
+3- Select the Zoho Sheet account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Select “Create Row“choose channel event” dropdown.
+6-Select your workbook from “Workbooks Name” dropdown.
+7-Select your worksheet from “Worksheet Name” dropdown
+8- Map the shopify variables into the Sheet Fields.
+9-Check the status/Enable button and press save button.
+10-Now go to shopify admin panel and add the product.
+Expected Result:
+product add successfully into  in the Zoho Sheet.
+
+
+
+
+
+
+#=> Keap Tools
+
+Keap Tools Demo video:
+https://drive.google.com/file/d/1WMykBRKEfn2ViFFAGfUmGj4PzqZgcP7F/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+
+App Name: Keap Tools
+App Installation Link
+https://kp-tools.connectify.co/install?shop=storedomain
+
+Open Keap with following creds in new browser.
+Keap Account Login link:
+https://signin.infusionsoft.com/login
+
+Keap Account Credentials:
+Email: hassan@connectify.co
+Password: qwQW12!@571e1115
+
+Keap Account Credentials:
+Email: majidsoftwarealliance@gmail.com
+Password: qwQW12!@571e1115
+
+Keap Account Credentials:
+Email: samajidbhatti@gmail.com
+Password: 3g!!FTyLhkRmAet
+
+
+To get credentials go on this link :
+https://keys.developer.keap.com/
+
+
+
+Sign up & Plan
+To access the Infusionsoft API you will need to create two accounts. A Developer account for your developer client ID and secret.
+Then an Infusionsoft Sandbox App, so you can link your Developer Account to your Sandbox App.
+Create a Developer Account : https://keys.developer.keap.com/accounts/create
+Create a Sandbox Account : https://sandbox.keap.com/
+
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Keap accounts with your email address by the below link
+https://try.keap.com/
+
+
+Test case 1:
+1-To push customers as a contacts into Keap,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Keap account page will be opened.
+3-Click on continue with Keap Tools app button. Signin with above shared Keap credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “create a contact” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the Setup fields form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A new contact will be added into the Keap with details of the customer.
+E-g Customer has been updated into you Keap with customer data.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+Test case 2:
+1- Add products into Keap,Click on ‘Automate from top menu.
+2-Choose products event from  the webhook drowpdown. Click on connect button. Keap account page will be opened.
+3- Select the Keap account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Select “Create Product channel event from “select channel event” dropdown.
+6- Map the shopify variables into the Setup fields form .
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and create the Product.
+Expected Result:
+Product added successfully into  in the Keap.
+
+
+
+
+#=> Elastic Email Tools
+
+Elastic Email Tools demo video:
+https://drive.google.com/file/d/1hNzubXEYLDgAI79DQJC1mH2e0akkkBty/view
+Demo Video For To Get Elastic Email API key: 
+https://drive.google.com/file/d/1UifHlxNMWVGuSwYBFoFCuoBwlygQ1Vvk/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+
+App Name: Elastic Email Tools
+App Installation Link
+https://appscorridor.com/elastic-email-app/
+
+Open Elastic Email with following creds in new browser.
+Elastic Email Account Login link:
+https://app.elasticemail.com/login
+
+user name : appssyncconnector@gmail.com
+psw : Admin123!
+
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup to your Elastic Email accounts with your email address by the below link
+https://app.elasticemail.com/marketing/create-account
+
+
+Test case 1:
+1-To push customers as a contacts into Elastic Email ,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Elastic Email account page will be opened.
+3-Click on continue with Elastic Email Tools app button. Signin with above shared Elastic Email credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “add contact” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the Setup fields form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A new contact will be added into the Elastic Email with details of the customer.
+E-g Customer has been added into you Elastic Email with customer data.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+
+Test case 2:
+1- Send order confirmation email  using Elastic Email,Click on ‘Automate from top menu.
+2-Choose Order event from  the webhook drowpdown. Click on connect button. Elastic Email account page will be opened.
+3- Select the Elastic Email account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose orders/create event.
+5-Select “Send Email”,from “select channel event” dropdown.
+6- Map the shopify variables into the Setup fields form .
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and create the order with customer information.
+Expected Result:
+Email sent successfully using Elastic Email.
+
+
+
+
+
+#=> Discord Tools
+
+Discord Tools Demo video:
+https://drive.google.com/file/d/1vkswfqSEdlkt50lYm3CVpLF_vDQQ-LWZ/view
+
+Demo Video For To Get Discord Cient Id , Secret and Bot token : 
+https://drive.google.com/file/d/1GDfEkIA93n2lSDmGty8J4w5h3ko69X9d/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+
+App Name: Discord Tools
+App Installation Link
+https://discord-tools.connectify.co/install?shop=storedomain
+
+Open Discord with following creds in new browser.
+Discord Account Login link:
+https://discord.com/login
+
+Open Discord developer URL;
+https://discord.com/developers/
+
+Discord Account Credentials:
+Email: appssyncconnector@gmail.com 
+Password: AdminqwQW12!@
+
+Discord Account Credentials:
+email:appssyncconnector@gmail.com
+Password: Admin123!
+
+email:majidsoftwarealliance@gmail.com
+Password: qwQW12!@majid
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your discord accounts with your email address by the below link
+https://discord.com/register
+
+
+Test case 1:
+1-Triggered when a new customer is created in Shopify send a welcome message to a channel.Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Discord account page will be opened.
+3-Click on continue with Discord Tools app button. Signin with above shared Discord credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “Send Message To Channel” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the Setup fields form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A message send to channel of Create Customer into the Discord.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+Test case 2:
+1- Triggered when a new product is created in Shopify send a message to a Discord channel notifying about the new product,Click on ‘Automate from top menu.
+2-Choose products event from  the webhook drowpdown. Click on connect button. Discord account page will be opened.
+3- Select the Discord account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Select “Send Message To Channel event from “select channel event” dropdown.
+6- Map the shopify variables into the Setup fields form .
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and create the Product.
+Expected Result:
+A message send to channel of Create Product into the Discord.
+
+
+
+
+
+#=> ConvertKit Test Cases
+
+ConvertKit Tools Demo video:
+https://drive.google.com/file/d/1uzd1KQvJOGCFmJZPZcC-NscnBICp-S-G/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+
+App Name: ConvertKit Tools
+App Installation Link:
+https://convertkit-tools.connectify.co/install?shop=storedomain
+
+
+Open ConvertKit with following creds in new browser.
+ConvertKit Account Login link:
+https://app.convertkit.com/users/login
+
+
+ConvertKit Account Credentials:
+Email: appssyncconnector@gmail.com 
+Password: AdminqwQW12!@
+
+Email: huraira5658@gmail.com
+Password: Admin.123
+
+Email: samajidbhatti@gmail.com
+Password: Admin.123
+Your ConvertKit Domain : ecommerce-12.ck.page
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your ConvertKit accounts with your email address by the below link
+https://app.convertkit.com/users/signup
+
+Test case 1:
+1.To add Shopify customers as subscribers into ConvertKit, click on 'Automate' from the top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A ConvertKit account page will open.
+3.Click on the 'Continue with ConvertKit Tools' app button. Sign in with the ConvertKit credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Add Subscriber to Form' channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables into Setup fields form.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/tools-app/ and create a customer.
+Expected Result:
+A new subscriber will be added to ConvertKit with the details of the customer.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+Test case 2:
+1- Add Tag into ConvertKit,Click on ‘Automate from top menu.
+2-Choose product event from  the webhook drowpdown. Click on connect button. ConvertKit account page will be opened.
+3- Select the ConvertKit account which you added previously.
+4-map the fields 
+5-Choose webhook from the select webhook topic  dropdown,choose product/create event.
+6-Select “Create a Tag” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into Setup fields form.
+8-Check the status/Enable button and press save button.
+9-10-Now go to shopify admin panel and create a product.
+Expected Result:
+A new Tag will be added into the ConvertKit with details of the Product.
+
+
+
+#-> Sendinblue 
+
+Sendinblue Tools Demo video:
+https://drive.google.com/file/d/1rWj5kuUuxMnqWo2-y4gPGjzAo45IIkT_/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+
+App Name: Sendinblue Tools
+App Installation Link:
+https://sendinblue-tools.connectify.co/install?shop=storedomain
+
+Open Sendinblue with following creds in new browser.
+Sendinblue Account Login link:
+https://account-app.brevo.com/account/login
+
+Sendinblue Account Credentials:
+Email: appssyncconnector@gmail.com
+Password: AdminqwQW12!@
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Sendinblue accounts with your email address by the below link
+https://onboarding.brevo.com/account/register
+
+Test case 1:
+1-To push customers as a contacts into Sendinblue,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Sendinblue account page will be opened.
+3-Click on continue with Sendinblue Tools app button. Signin with above shared Sendinblue credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “create contact” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into the Setup fields form .
+8-Check the status/Enable button and press save button.
+9-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A new contact will be added into the Sendinbluet with details of the customer.
+E-g Customer has been updated into you Sendinblue with customer data.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages
+Test case 2:
+1- Send a transcational email by Sendinblue,Click on ‘Automate from top menu.
+2-Choose Order event from the webhook drowpdown. Click on connect button. Sendinblue account page will be opened.
+3- Select the Sendinblue account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose order/create event.
+5-Select “Send a transcational email” channel event from “choose channel event” dropdown.
+6- Map the shopify variables into Setup fields form.
+7-Check the status/Enable button and press save button.
+8-10-Now go to shopify admin panel and create a order.
+Expected Result:
+A confermation mail send on your order create.
+
+
+
+
+#=> Drip Test Cases
+
+Drip Tools Demo video:
+https://drive.google.com/file/d/1c3E1w1Mul3ND89KL6BeJasNDymOXUksk/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+
+App Name: Drip Tools
+App Installation Link:
+https://drip-tools.connectify.co/install?shop=storedomain
+
+Drip API Token : 51f1e5923d16198e8f4a4280956b14b2
+
+Open Drip with following creds in new browser.
+Drip Account Login link:
+https://login.getdrip.com/login/email
+
+Drip Account Credentials: (Expired)
+Email: appssyncconnector@gmail.com 
+Password: AdminqwQW12!@
+
+Email : samajidbhatti@gmail.com
+Password : qwQW12!@majid
+API Token : a00cda0a281b5408299e7c087a1bd009
+
+
+Email : appssynctools@gmail.com
+Password : shopifyapps
+API Token : f54aaf37a4585d67e1371b06ffb69a2f
+
+
+
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Drip accounts with your email address by the below link
+https://www.drip.com/signup
+
+Test case 1:
+1.To add Shopify customers as subscribers into Drip, click on 'Automate' from the top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A Drip account page will open.
+3.Click on the 'Continue with Drip Tools' app button. Sign in with the Drip credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Add Or Update Subscriber' channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables into Setup fields form.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/tools-app/ and create a customer.
+Expected Result:
+A new subscriber will be added to Drip with the details of the customer.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+Test case 2:
+1- Add Order customer into Drip,Click on ‘Automate from top menu.
+2-Choose order event from  the webhook drowpdown. Click on connect button. Drip account page will be opened.
+3- Select the Drip account which you added previously.
+5-Choose webhook from the select webhook topic  dropdown,choose order/create event.
+6-Select Add people to campaign” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into Setup fields form.
+8-Check the status/Enable button and press save button.
+9-10-Now go to shopify admin panel and create a order.
+Expected Result:
+A a people will be added into the Drip campaign with details of the order customer.
+
+
+
+
+
+#=> SalesForce Test Cases
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Salseforce Tools
+Open Salseforce with following Credentials in new browser.
+Login link: https://login.salesforce.com/
+Username: appssynctools@gmail.com
+Password: 6564@HCom
+AppName :  AppSync
+
+For connectify test new app install on same email :
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Salseforce accounts with your email address by the below link
+https://developer.salesforce.com/signup
+
+URL for a demo of the app’s installation and functionality:
+https://drive.google.com/file/d/1pn9nnzqsw6vtc-19zT_Lgd94P0RX9R6K/view
+
+Salesforce Tools Get Credentials Demo video:
+https://drive.google.com/file/d/1KW-WV8FEHefocRmrGiCPDl7YSx2ZFR4T/view
+
+Test case 1:
+1-To save customers as a contacts into Salseforce,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Salseforce account page will be opened.
+3-Click on continue with Salseforce Tools app button. Signin with above shared Salseforce credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “create Record channel" event from “choose channel event” dropdown.
+7-Choose Object from the Salesforce Object dropdown,Choose "Contact".
+8- Map the shopify variables into the Salesforce Object form .
+9-Check the status/Enable button and press save button.
+10-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+10-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A new contact will be added into the Salesforce with details of the customer.
+E-g Contact has been updated into you Salesforce with customer data.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail message
+
+
+
+
+
+
+#=> Sendgrid Test Cases
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Sendgrid Tools
+Open Sendgrid with following creds in new browser.
+Sendgrid Account Login link:
+https://app.sendgrid.com/login   or ==>  https://login.twilio.com/u/login?state=hKFo2SA3NW9DZ3VHQkZ2VXdZSlVfQm0xRl9COGhVcnFZU24xcKFur3VuaXZlcnNhbC1sb2dpbqN0aWTZIDNKekUtUXdHbGRLUWFDYl9aa1JsZEE4VTA0V1R4OHZwo2NpZNkgR244UWMyZ1FOa2trZ0llT2s4QlJqRWZ5eWNoMTU2VUk
+Sendgrid Account Credentials:
+Email: appssynctools@gmail.com
+Password: AdminqwQW12!@majid
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Sendgrid accounts with your email address by the below link
+https://signup.sendgrid.com/
+
+URL for a demo of the app’s installation and functionality:
+https://drive.google.com/file/d/1p4t6rxqmPJTcoqtgtB-O5jufQVOj4-Uw/view
+
+Sendgrid Tools Get Credentials Demo video:
+https://drive.google.com/file/d/1htwHVoCZFSh4n17shsvO-n6gfH9rZraM/view
+
+Test case 1:
+1.To add Shopify customers as contacts into Sendgrid, click on 'Automate' from the top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A Sendgrid account page will open.
+3.Click on the 'Continue with Sendgrid Tools' app button. Sign in with the Sendgrid credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Add Or Update Contact' channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables into Setup fields form.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/tools-app/ and create a customer.
+Expected Result:
+A contact will be added Or Updated to Sendgrid with the details of the customer.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+Test case 2:
+1- Add List into Sendgrid,Click on ‘Automate from top menu.
+2-Choose product event from  the webhook drowpdown. Click on connect button. Sendgrid account page will be opened.
+3- Select the Sendgrid account which you added previously.
+4-map the fields 
+5-Choose webhook from the select webhook topic  dropdown,choose product/create event.
+6-Select “Create List” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into Setup fields form.
+8-Check the status/Enable button and press save button.
+9-10-Now go to shopify admin panel and create a product.
+Expected Result:
+A List will be added into the Sendgrid with details of the Product.
+
+
+SG Account :
+username :  majidsoftwarealliance@gmail.com
+PSW : qwQW12!@majidsundas
+qwQW12!@majidadmin
+
+Majid Account Api key (Majid_Sendgrid_App) :
+
+
+username : majid@appscorridor.com
+psw : snus4BFETPrQ78eqwQW12!@
+
+username : majid@softwarealliance.dk
+psw : qwQW12!@majid804
+Recovery Code : DLZFWTYKGA41DFYNY3QAE69D
+Recovery Code : PMKTZGT314QFBJ6GAWXFRW3K
+
+username : appssyncconnector@gmail.com
+Recovery Code : G59JV2LY2ANENMDWUVPMUYQ2
+
+Email : ms.abuhuraira.804@gmail.com
+Psw : qwQW12!@
+Recovery Code : ZLBSAVPN5E2HEZXQDM9PJ2J2
+
+#=> Clicksend Test Cases
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Clicksend Tools
+Open Clicksend with following creds in new browser.
+Clicksend Account Login link:
+https://dashboard.clicksend.com/login
+Clicksend Account Credentials:
+Username: hassantahir01
+Password: &&Admin@123!
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Clicksend accounts with your email address by the below link
+https://dashboard.clicksend.com/signup/step1
+
+URL for a demo of the app’s installation and functionality:
+https://drive.google.com/file/d/1LpwxstP3pDuYT4j35Im4DV6bYOnt7uhO/view
+
+Test case 1:
+1.To add Shopify customers as contacts into Clicksend, click on 'Automate' from the top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A Clicksend account page will open.
+3.Click on the 'Continue with Clicksend Tools' app button. Sign in with the Clicksend credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Create Contact' channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables into Create Contact fields form.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/tools-app/ and create a customer.
+Expected Result:
+A contact will be added Or Updated to Clicksend with the details of the customer.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+Test case 2:
+1- Add Contact List into Clicksend,Click on ‘Automate from top menu.
+2-Choose product event from  the webhook drowpdown. Click on connect button. Clicksend account page will be opened.
+3- Select the Clicksend account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose product/create event.
+5-Select “Create Contact List” channel event from “choose channel event” dropdown.
+6- Map the shopify variables into Setup fields form.
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and create a product.
+Expected Result:
+A Contact List will be added into the Clicksend with details of the Product.
+
+
+
+# => Zendesk Sell Tools Test Cases
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Zendesk Sell Tools
+Open Zendesk with following creds in new browser.
+Zendesk Account Login link:
+https://developer7688.zendesk.com/auth/v2/login/
+Zendesk Account Credentials:
+Username / Email : appssyncconnector@gmail.com  // Now this is expire
+Password: AdminqwQW12!@
+Zendesk Sell Api Token: f516c87c9d849c90700cbb810032925d4d888670c39fb4ff721780d361eab1f2
+
+Zendesk Sell Api Token: 73cb98c4b8f5327fd9e36a9a1d8d2d278525fd4a4972e8f21e972341d0ab79f8 // appsynctools email account expire after 20 july
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Zendesk accounts with your email address by the below link
+https://www.zendesk.com/register/?variant=406#step-1
+
+URL for a demo of the app’s installation and functionality:
+https://drive.google.com/file/d/1_qcsqMs85mLJwzkSz9qaFImlKp_O8j_t/view
+
+Zendesk Sell Get Credentials Demo video:
+https://drive.google.com/file/d/1dS5M-_Miw-REKjYDRvwpPJkgDHsGN6W1/view
+
+Test case 1:
+1.To add Shopify customers as lead into Zendesk Sell, click on 'Automate' from the top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A Zendesk Sell account page will open.
+3.Click on the 'Continue with Zendesk Sell Tools' app button. Sign in with the Zendesk Sell credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Add Lead' channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables into Setup fields form.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/tools-app/ and create a customer.
+Expected Result:
+A Lead will be added into Zendesk Sell with the details of the customer.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+Test case 2:
+1- Add Product into Zendesk Sell,Click on ‘Automate from top menu.
+2-Choose product event from  the webhook drowpdown. Click on connect button. Zendesk Sell account page will be opened.
+3- Select the Zendesk Sell account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose product/create event.
+5-Select “Add Product” channel event from “choose channel event” dropdown.
+6- Map the shopify variables into Setup fields form.
+7-Check the status/Enable button and press save button.
+8-Now go to shopify admin panel and create a product.
+Expected Result:
+A Product will be added into the Zendesk Sell with details of the Product.
+
+
+
+
+# ==> Zoho Books Tools
+
+zoho account :
+
+Username / Email : appssyncconnector@gmail.com
+Password: shopifyapps
+
+Username / Email : huraira5658@gmail.com
+Password: shopifyapps
+
+Username / Email : majidsoftwarealliance@gmail.com
+Password: qwQW12!@majid
+
+Username / Email : appssynctools@gmail.com
+Password: qwQW12!@majid
+
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Zoho Books Tools
+Open Zoho CRM with following creds in new browser.
+Zoho CRM Account Login link:
+https://accounts.zoho.com/signin
+Zoho CRM Account Credentials:
+Username / Email : appssyncconnector@gmail.com
+Password: shopifyapps
+
+huraira zoho crm credentials :
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Zendesk accounts with your email address by the below link
+https://accounts.zoho.com/register
+
+URL for a demo of the app’s installation and functionality:
+https://drive.google.com/file/d/1Gc0UvLkdEU32Rl2Dybv3g_pvVhOjs_Q8/view
+
+Zoho Books Get Credentials Demo video:
+https://drive.google.com/file/d/1vsi6zV91XGAqxEAv_j4IswWskD9bRnvh/view
+Zoho CRM API Console To Get API key & Secret : https://api-console.zoho.com/    Authorized Redirect URIs filed
+
+Test case 1:
+1-To push customers data into Zoho Books ,Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook drowpdown. Click on connect button. Zoho Books account page will be opened.
+3-Click on continue with Zoho Books Tools app button or if you have your own credentials the Click on continue with your own app. Signin with above shared Zoho Books credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions. 
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “Create Customer" channel event from “select channel event” dropdown.
+7- Select "Your Organization" from "select Organization" dropdown. 
+8- Map the shopify variables into the Set up action Fields .
+9-Check the status/Enable button and press save button.
+10-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+11-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A customer will be added into the Zoho Books with details of the customer.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages 
+Test case 2:
+1- Add products as items into Zoho Books,Click on ‘Automate from top menu.
+2-Choose products event from  the webhook drowpdown. Click on connect button. Zoho Books account page will be opened.
+3- Select the Zoho Books account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Select “Create item“ choose channel event” dropdown.
+6- Select "Your Organization" from "select Organization" dropdown. 
+7- Map the shopify variables into the Set up action Fields.
+8-Check the status/Enable button and press save button.
+9-Now go to shopify admin panel and add the product.
+Expected Result:
+product add successfully into  in the Zoho Books.
+
+
+
+
+# ==> Trello :
+
+Login Link : https://trello.com/en/login
+
+Account :
+    Email : appssynctools@gmail.com
+    username : appsyntools
+    psw : AdminqwQW12!@
+    Workspace : AppsyncTools Workspac
+    App Name : MyAppsync
+
+    Trello Developer Console to get trello key : https://trello.com/power-ups/admin
+
+
+# ==> Trello Tools
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Trello Tools
+Open Trello with following creds in new browser.
+Trello Account Login link:
+https://trello.com/en/login
+Trello Account Credentials:
+Username / Email : appssynctools@gmail.com
+Password: AdminqwQW12!@
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your Zendesk accounts with your email address by the below link
+https://trello.com/signup
+
+URL for a demo of the app’s installation and functionality:
+https://drive.google.com/file/d/12tQaxe2eH9ehzdB1X1-NvMi6LgHWY244/view
+
+Trello Get Credentials Demo video:
+https://drive.google.com/file/d/1tA5-6BvWLAbk8ulCuanJ6rCIqegQbB3u/view
+Trello Developer Console link to get trello key : https://trello.com/power-ups/admin
+
+Test case 1:
+1-To push customers data into Trello specific list of board, Click on ‘Automate from top menu.
+2-Choose customer event from  the webhook dropdown. Click on connect button. Trello account page will be opened.
+3-Click on continue with Trello Tools app button or if you have your own credentials the Click on continue with your own app. Signing with above shared Trello credentials.
+4-After this , Config page contains 2 tabs,1st tab is the setup screen and 2nd is conditions.
+5-Choose webhook from the select webhook topic  dropdown,choose customers/create event.
+6-Select “Create Customer" channel event from “select channel event” dropdown.
+7- Choose "Create Card" from "select channel events" dropdown.
+8- Map the shopify variables into the Set up action Fields .
+9-Check the status/Enable button and press save button.
+10-You can check saved webhook events by click 'Registered Webhook' menu from the top.Check/verify all configured webhooks including current under this screen.
+11-Now go to admin panel https://admin.shopify.com/store/tools-app/ and create the customer.
+Expected Result:
+A customer will be added into the Trello with details of the customer.
+Note:
+Go to 'Logs' menu within the app to see logs of all events with success and fail messages
+Test case 2:
+1- Add products as items into Trello specific list of board, Click on ‘Automate from top menu.
+2-Choose product event from  the webhook dropdown. Click on connect button. Trello account page will be opened.
+3- Select the Trello account which you added previously.
+4-Choose webhook from the select webhook topic  dropdown,choose products/create event.
+5-Choose "Create Card" from "select channel events" dropdown.
+7- Map the shopify variables into the Set up action Fields.
+8-Check the status/Enable button and press save button.
+9-Now go to shopify admin panel and add the product.
+Expected Result:
+product add successfully into into the Trello.
+
+
+#=> Icontact Tools Test Cases
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+App Name: Icontact Tools
+Icontact with following creds in new browser.
+Icontact Account Login link:
+https://www2.icontact.com/login
+Icontact Account Credentials:
+Username / Email : appssyncconnector@gmail.com
+Password: Appscorridor@123
+Icontact Application ID (AppId) : 8a3814fd539c327e5b067f60c65f4e32
+Icontact Password for automate the account : 3wqLuSbUN8B2cVRZnKDQ1lzT
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your I-contact accounts with your email address by the below link
+https://www.icontact.com/signup/
+
+URL for a demo of the app’s installation and functionality
+https://drive.google.com/file/d/1_GdjyYfhB4JS8yoL1WzVXD21fhLoExYp/view
+
+Test case 1:
+1.To add customers as contact in Icontact ,Click on ‘Automate from top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A icontact account page will open.
+3.Click on the 'Continue with Icontact Tools' app button. Sign in with the Icontact credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Add contact’ channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables into Setup fields form.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/tools-app/ and create a customer.
+Expected Result:
+.New Contact should be added to your Icontact containing the customer's details.
+E-g.Contact added successfully to your Icontact account.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+
+
+icontact account
+hassantahir@appscorridor.com
+Appscorridor@123
+
+
+Test-app
+app-id :f25cd0ab0c12efbb03d7b5c42bd2fc30
+username :hassantahir@appscorridor.com
+psw : ]tNpyzk^eT;Rl2:L,XI5aH3Cd?Gv~0Mj
+
+
+#=> ConvertKit Tools Test Cases
+
+
+To open the app tab for the Convert kit URL : https://app.kit.com/apps/
+
+
+
+
+ConvertKit Tools Demo video:
+https://drive.google.com/file/d/1uzd1KQvJOGCFmJZPZcC-NscnBICp-S-G/view
+
+Shopify Test Store:
+username/email "appssyncconnector@gmail.com", password: shopifyapps,
+store link: "https://admin.shopify.com/store/tools-app/"
+
+App Name: ConvertKit Tools
+App Installation Link:
+https://convertkit-tools.connectify.co/install?shop=storedomain
+
+
+
+Open ConvertKit with following creds in new browser.
+ConvertKit Account Login link:
+https://app.convertkit.com/users/login
+
+ConvertKit Account Credentials:
+Email: appssyncconnector@gmail.com
+Password: AdminqwQW12!@
+
+Note:
+If you're unable to log in due to 2FA or OTP,you can signup with your ConvertKit accounts with your email address by the below link
+https://app.convertkit.com/users/signup
+
+Test case 1:
+1.To add Shopify customers as subscribers into ConvertKit, click on 'Automate' from the top menu.
+2.Choose 'Customer' event from the webhook dropdown. Click on the 'Connect' button. A ConvertKit account page will open.
+3.Click on the 'Continue with ConvertKit Tools' app button. Sign in with the ConvertKit credentials provided above.
+4.After this, the config page contains two tabs: the setup screen and the conditions.
+5.Choose 'customers/create' event from the 'Select webhook topic' dropdown.
+6.Select 'Add Subscriber to Form' channel event from the 'Choose channel event' dropdown.
+7.Map the Shopify variables into Setup fields form.
+8.Check the status/enable button and press the 'Save' button.
+9.You can check the saved webhook events by clicking on the 'Registered Webhook' menu from the top. Verify that all configured webhooks, including the current one, are displayed on this screen.
+10.Now go to the admin panel https://admin.shopify.com/store/tools-app/ and create a customer.
+Expected Result:
+A new subscriber will be added to ConvertKit with the details of the customer.
+Note:
+Go to the 'Logs' menu within the app to see logs of all events with success and fail messages.
+Test case 2:
+1- Add Tag into ConvertKit,Click on ‘Automate from top menu.
+2-Choose product event from  the webhook drowpdown. Click on connect button. ConvertKit account page will be opened.
+3- Select the ConvertKit account which you added previously.
+4-map the fields
+5-Choose webhook from the select webhook topic  dropdown,choose product/create event.
+6-Select “Create a Tag” channel event from “choose channel event” dropdown.
+7- Map the shopify variables into Setup fields form.
+8-Check the status/Enable button and press save button.
+9-10-Now go to shopify admin panel and create a product.
+Expected Result:
+A new Tag will be added into the ConvertKit with details of the Product.
+
+
+
+#GetResponse
+
+    To Get Api URL :
+        https://app.getresponse.com/api
+
+    Register URL:
+        https://www.getresponse.com/start-free
+
+    Login URL:
+        https://app.getresponse.com/login
+
+    Account :
+        Email : appssyncconnector@gmail.com
+        Password : Admin123!
+
+    Account :
+        Email : samajidbhatti@gmail.com
+        Password : MajidqwQW12!@
+
+    Account :
+        Email : majidsoftwarealliance@gmail.com
+        Password : MajidqwQW12!@
+        key : fjd5iiepsul3dtcrvd0sgv01jeuwyup8
+
+
+
+QBO =>
+
+    QBO Login Link :
+        https://accounts.intuit.com/app/sign-in?app_group=QBO&asset_alias=Intuit.devx.devx&app_environment=prod
+
+    To create new account for QBO :  h
+        ttps://developer.intuit.com/app/developer/qbo/docs/get-started/start-developing-your-app
+
+    To open the App dashboard ;
+        https://developer.intuit.com/app/developer/dashboard
+
+Drop Box =>
+
+    username : appssyncconnector@gmail.com
+    psw : Admin123!
+    App Name : SA-Sync-Dbox
+    App key : mbka880lvv8490p
+    App scrt : ndhb77jrwgoyvny
+
+    to get client in go to :  https://www.dropbox.com/developers.
+    create an app and
+
+
+Active campaign =>
+
+:::::::::: This is expire ::::::::::
+    Name : SA-Developer
+    psw : Admin123!
+    Account Name : appscorridor
+    APP URL : https://appscorridor.activehosted.com/
+    username : majid@appscorridor.com
+
+
+:::::::::: This is expire ::::::::::
+    Account-Name : appssyncconnector
+    username : appssyncconnector@gmail.com
+    psw : AppsConnector123!@#
+
+
+
+
+Mailchimp : =>
+
+To get App credentials :  go to account `Profile` then click on `Extras` And chose the Option `Registered Apps`
+https://us21.admin.mailchimp.com/account/oauth2/  ( for account of appssyncconnector@gmail.com )
+
+https://login.mailchimp.com/
+
+Email: zaib33630@gmail.com
+Password: VkaTD-gp4K735d!
+
+
+Email : appssyncconnector@gmail.com
+Password : Admin123!
+
+
+
+Google App get Credentials :
+
+Email :
+
+ Step-by-Step Guide:
+1. Go to Google Cloud Console
+Visit: https://console.cloud.google.com/
+
+2. Create or Select a Project
+At the top menu, choose an existing project or click "New Project" to create one.
+
+3. Enable the API You Need
+Go to APIs & Services > Library
+
+Search for the required API (e.g., Google+ API, OAuth 2.0, or Google Drive API) depending on your use case.
+
+Click Enable.
+
+4. Create OAuth 2.0 Credentials
+Go to APIs & Services > Credentials
+
+Click + Create Credentials > OAuth client ID
+
+If prompted, configure the OAuth consent screen (give your app name, email, etc.)
+
+Then, select Application type:
+
+For web apps: Choose Web application
+
+Set:
+
+Name of your client
+
+Authorized redirect URIs (e.g., http://localhost:8000/auth/callback)
+
+5. Get the Credentials
+After creating it, you’ll see: Clit ID and Client Scrt
+
+403324288937-88gcqqctdlblli98ggqe1cevt400cklf.apps.googleusercontent.com
+
+
+Slack :
+
+to open the slack app :
+
+https://api.slack.com/apps/A0517KCTYUT/oauth
+
+
+Paper-Form :
+userName : majidsoftwarealliance@gmail.com
+psw : qwQW12!@
+access_token : eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIzIiwianRpIjoiN2IwYzY3NDQ0N2YxZTM2ZWE4N2Y0NmUwYWUzNmY3ZjE3YTIwMzZjY2NiMGQ5NWIzN2RiMDNhNmI1YmVlOWRhZGIwNzZmNzk0Zjg3YzEzYTkiLCJpYXQiOjE3NTQzMTUxODkuMzIxOTc1LCJuYmYiOjE3NTQzMTUxODkuMzIxOTc4LCJleHAiOjQ5MDk5ODg3ODkuMzE2MDA3LCJzdWIiOiI0OTIzMTQiLCJzY29wZXMiOltdfQ.lOmYw_ZoZxT_seKKys4nYMQEdjnOI3d7dV9N3YuSyhIWgas-umfOrgtHOYyK268MI2zS8k5Bg6nc4xxek46QHY3x8-jR2sUGA0Va0u5hShmY8sIZkf7ohKCMd3RuKUe_M4loTQmwYd9L8mK_xQPne8yqpdPlK0stSr3mJ3o2yKAteinueBDaT1JUqNbNNRR-WvoJdp_rF1UjdvjYNf5W1UEo0ZL_LIA62oPMtM-mb8qQyqH5LTU_Eqj4W1qrhIdnjkaBdQtgE3tqR-veeyP000qUaMzKtxJu52bNg4AJsyynuCyFwHcgQ8gc230Cs3Z-7VBcIyw39b3fEkPiaszA-SpZkqpR25Pp2McErZAReY_yCjfxAZ2UKAT7l1GCEBlFj2hAl4xHVVnVxvv84QKoaEWiNn8nRNZXQoLzE-xmlVJxyGqemMzqA4aFWXJVEXn5uVvTH8LaGBR6plra1O3JHgFAdOI2gS4RYWEut3i9xEtTE_Z7TwLapRKUPgXdhNnOZvWfaQrZ0CLLKaHfA5M-RNAc6-0OkdX18Nv1rZypwU_OujacsLxxnB9OadWmIDE2U3XFnn1qciZKNKKAG-kdvGtj7wXBf0NG5RiD2eeK14lzMXcuNx7UWL-h27dDtCUUut7_0lqadmxNgq2qQ3SFxh5WoskpwIMnnb1i8NTsc8c
+
+
+TIKTOK :
+
+developer account :
+
+Email : appssyncconnector@gmail.com
+Psw : /h9]rR!7$.JL?sm
+Business Account :
+Email : appssyncconnector@gmail.com
+Psw : qwQW12!@
+
+
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+  ttq.load('D28T873C77U5781IPF3G');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+
+TikTok Ads Manager Account :
+Email : appssynctools@gmail.com
+Psw : qwQW12!@
+
+

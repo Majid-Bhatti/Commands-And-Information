@@ -1,0 +1,96 @@
+RUN PROJECT OF SERVER SETTING ON LOCAL : php -S localhost:8000 -t .
+
+git reset --soft HEAD~1
+
+
+check server logs : tail -f /var/log/apache2/access.log
+
+git pull origin
+git remote -v
+
+TO RUN the Parmanent yarn dev on server ;    pm2 start yarn --name "automous-webhook-setup" -- dev
+
+For stop : pm2 stop 3
+For List : pm2 list
+For Restart : pm2 restart 3
+
+php artisan schedule:run
+
+cd /var/www/connector.shopifypioneer.com/webhook_setup/project/
+
+echo " " > storage/logs/laravel.log ; clear ; tail -f storage/logs/laravel.log
+echo "" > storage/logs/laravel.log ;php artisan queue:restart;clear;tail -f storage/logs/laravel.log
+
+clear ; php artisan queue:work --queue=eb-webhooks,default,webhooks,quick,email,delay,notification,usage_based
+
+mv dropbox-jobs.conf new-name.conf
+cp staging-workflow-jobs.conf ms-dev-connectify.conf
+
+cd /etc/supervisor/conf.d/
+cd /home/logs/workers/
+
+echo " " > qa1_worker.log ; clear ; tail -f qa1_worker.log
+
+
+supervisorctl start ms-dev-connectify:*
+supervisorctl stop qa-jobs1:*
+supervisorctl restart kp-jobs:*
+supervisorctl status ms-dev-connectify:*
+
+supervisorctl start staging-workflow-jobs:*
+supervisorctl restart staging-workflow-jobs:*
+supervisorctl stop zoho-books-jobs:*
+supervisorctl status zoho-books-jobs:*
+
+supervisorctl reread
+supervisorctl update
+supervisorctl stop all
+supervisorctl start all
+supervisorctl status
+
+
+php artisan queue:listen
+
+php artisan queue:restart
+
+
+echo "" > /var/www/connector.shopifypioneer.com/zoho-sheet-app/project/storage/logs/laravel.log;tail -f  /var/www/connector.shopifypioneer.com/zoho-sheet-app/project/storage/logs/laravel.log
+
+
+echo "" > /home/logs/workers/connectify_worker.log;tail -f /home/logs/workers/connectify_worker.log
+
+nano /etc/supervisor/conf.d/connectify-jobs.conf
+
+
+
+service supervisor status
+
+service supervisor restart
+
+service supervisor start
+
+supervisorctl start job-name :   *
+
+supervisorctl stop job-name :   *
+
+supervisorctl status
+
+supervisorctl reread
+
+supervisorctl update
+
+ cd /etc/supervisor/conf.d/
+
+php artisan optimize:clear;
+php artisan config:cache;
+php artisan queue:restart;clear
+
+php artisan queue:restart;clear
+
+
+cp -r dropbox-app new-dropbox-app
+
+
+Bulk-sync modal variable hide under this fix this :
+
+rich-textarea-style.css ( .ui-widget-content set z-index : 99999 )

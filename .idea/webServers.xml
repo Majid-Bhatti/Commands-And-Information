@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="589769ce-ddfd-481a-a406-4baf7863afba" name="connetor-appscoridor">
+        <fileTransfer accessType="SFTP" host="198.199.77.231" port="22" sshConfigId="c365dd44-ba74-4171-a40d-c030a930f987" sshConfig="root@198.199.77.231:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
